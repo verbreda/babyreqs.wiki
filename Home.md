@@ -1,5 +1,7 @@
 # babyreqs wiki
 
+![babyreqs logo](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-logo.png)
+
 **babyreqs** is a desktop editor for requirements kept as one YAML file per
 requirement inside a git repository. Every save is validated, written atomically
 and committed, so the repository history is the audit trail.
@@ -8,6 +10,14 @@ and committed, so the repository history is the audit trail.
 - Releases: <https://github.com/verbreda/babyreqs/releases>
 - Source: <https://github.com/verbreda/babyreqs>
 - Issues: <https://github.com/verbreda/babyreqs/issues>
+
+## Screenshots
+
+![babyreqs editing the demo repository](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-overview.png)
+
+*The bundled IEEE 802.1Q / RFC 1812 demo repository: hierarchy tree,
+colour-coded statuses, relations and custom columns, with Markdown, math and
+PlantUML diagrams rendered in the grid.*
 
 ## Contents
 
