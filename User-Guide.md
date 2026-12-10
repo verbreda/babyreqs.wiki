@@ -13,6 +13,9 @@ Switching repositories prompts to save or discard pending changes.
 
 ## The main window
 
+The window opens maximized with the full hierarchy expanded. Use
+**View > Expand Tree / Collapse Tree** to change the tree state.
+
 The grid lists every requirement; the tree on the left shows the hierarchy and
 stays in sync with the grid selection. A requirement can appear more than once in
 the tree when it has multiple parents.
