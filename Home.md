@@ -13,11 +13,10 @@ and committed, so the repository history is the audit trail.
 
 ## Screenshots
 
-![babyreqs editing the demo repository](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-overview.png)
+![babyreqs editor layout](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-overview.png)
 
-*The bundled IEEE 802.1Q / RFC 1812 demo repository: hierarchy tree,
-colour-coded statuses, relations and custom columns, with Markdown, math and
-PlantUML diagrams rendered in the grid.*
+*The editor layout: hierarchy tree, requirement grid, status colors, relations,
+custom columns and rendered Markdown.*
 
 ## Contents
 
@@ -40,7 +39,13 @@ babyreqs my-requirements
 
 # Validate in CI (never imports wxPython)
 babyreqs-cli validate my-requirements --strict
+
+# Open the project's maintained requirements/demo repository from its checkout
+babyreqs requirements
 ```
+
+The tracked `requirements/` folder is also the application's source-allocation
+and test-traceability map; the development test suite checks it for drift.
 
 ## Where things live
 

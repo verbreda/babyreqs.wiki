@@ -5,8 +5,9 @@
 - **File > Open Repository...** (`Ctrl+O`) — pick a git repository directory.
 - **File > Create New Repository...** (`Ctrl+N`) — initialises a repository with
   a `README.md` and an example `title.yaml`.
-- **File > Create Demo Requirements Repository...** — generates a four-level,
-  62-requirement IEEE 802.1Q / RFC 1812 sample.
+- From the project checkout, open its `requirements/` subfolder to browse the
+  application's specification and test traceability. It is also the maintained
+  demo repository (`babyreqs requirements` from the checkout root).
 - **Edit > Discard / Reload** (`Ctrl+R`, `F5`) — reread the YAML files.
 
 Switching repositories prompts to save or discard pending changes.
@@ -20,10 +21,10 @@ The grid lists every requirement; the tree on the left shows the hierarchy and
 stays in sync with the grid selection. A requirement can appear more than once in
 the tree when it has multiple parents.
 
-![The main window showing the demo repository](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-overview.png)
+![The main editor window](https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-overview.png)
 
-*The demo repository: hierarchy on the left, editable grid on the right, with
-status colours, relations, custom columns, Markdown, math and PlantUML.*
+*The editor layout: hierarchy on the left and the editable requirements grid
+on the right.*
 
 ## Editing
 
@@ -81,11 +82,11 @@ If the repository contains `title.yaml` (or `title.yml`), its `title`,
 the file.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-title-page.png" alt="PDF title page generated from the demo repository" width="520">
+  <img src="https://raw.githubusercontent.com/wiki/verbreda/babyreqs/images/babyreqs-demo-title-page.png" alt="PDF title page generated from the maintained requirements repository" width="520">
 </p>
 
-*The demo repository's `title.yaml` rendered as the first page of the PDF
-export.*
+*The maintained requirements repository's `title.yaml` rendered as the first
+page of the PDF export.*
 
 ## Status colours
 

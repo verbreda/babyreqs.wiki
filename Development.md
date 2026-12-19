@@ -17,8 +17,10 @@ python -m unittest discover -s tests -v
 ```
 
 The suite covers the repository/YAML layer, Markdown and PlantUML rendering,
-PDF structure, CLI behaviour and git safety guarantees. It does not need a
-display.
+PDF structure, CLI behaviour, GUI logic through test doubles, and git safety
+guarantees. It does not need a display. `tests/test_traceability.py` also checks
+that every Python file is allocated once in `requirements/` and every mapped
+test name exists.
 
 ## Project layout
 
@@ -32,7 +34,7 @@ display.
 | `babyreqs_gui/assets/` | Application icon and logo (packaged with the wheel) |
 | `docs/images/` | Artwork used by the README and wiki |
 | `scripts/generate_logo_assets.py` | Regenerates image assets from `babyreqs_logo.jpg` |
-| `babyreqs_demo_sample/` | Example repository (62 requirements) |
+| `requirements/` | Maintained application requirements, demo repository and test traceability |
 | `tests/` | Unit tests |
 | `babyreqs.spec` | PyInstaller build specification |
 | `.github/workflows/release.yml` | Tests, PyPI publish and bundle builds |

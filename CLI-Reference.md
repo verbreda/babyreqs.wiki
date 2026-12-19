@@ -17,7 +17,7 @@ Loads every requirement file, checks ids, titles, statuses and parent links,
 prints one line per issue and a summary:
 
 ```
-Validated 62 requirement(s), 61 parent link(s), 0 issue(s).
+Validated N requirement(s), M parent link(s), 0 issue(s).
 ```
 
 | Exit code | Meaning |

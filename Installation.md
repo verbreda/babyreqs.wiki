@@ -44,7 +44,7 @@ pip install -e ".[gui,math,dev]"
 | `gui` | wxPython | Desktop editor |
 | `math` | matplotlib | Rendered math images |
 | `all` | wxPython + matplotlib | Everything at runtime |
-| `dev` | pytest, matplotlib, PyInstaller | Contributing, packaging |
+| `dev` | pytest, matplotlib, PyInstaller, Pillow | Contributing, tests, packaging |
 | `cli` | PyYAML only | Kept for backwards compatibility |
 
 ## wxPython on Linux
